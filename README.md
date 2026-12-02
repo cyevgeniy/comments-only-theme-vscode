@@ -1,16 +1,25 @@
-# comments-only README
+# Comments only
 
-## Working with Markdown
+![Comments only logo](./logo.png)
 
-You can author your README using Visual Studio Code. Here are some useful editor keyboard shortcuts:
+A light VS Code theme that highlights comments in green and gives ordinary code a single foreground color. It is based on the [Comments-only color scheme for Sublime Text](https://github.com/cyevgeniy/sublime-comments-only).
 
-* Split the editor (`Cmd+\` on macOS or `Ctrl+\` on Windows and Linux).
-* Toggle preview (`Shift+Cmd+V` on macOS or `Shift+Ctrl+V` on Windows and Linux).
-* Press `Ctrl+Space` (Windows, Linux, macOS) to see a list of Markdown snippets.
+## Build the VSIX
 
-## For more information
+With Node.js 22 or later, run this from the repository root.
 
-* [Visual Studio Code's Markdown Support](http://code.visualstudio.com/docs/languages/markdown)
-* [Markdown Syntax Reference](https://help.github.com/articles/markdown-basics/)
+```sh
+npx --yes --package @vscode/vsce vsce package
+```
 
-**Enjoy!**
+The command creates `comments-only-0.0.1.vsix` in the repository root.
+
+## Install from a VSIX
+
+1. In VS Code, run **Extensions: Install from VSIX…** and select the package.
+2. Open the Color Theme picker and select **Comments only**.
+
+## Try it locally
+
+1. Open this repository in VS Code and press F5 to launch an Extension Development Host.
+2. In the new window, open the Color Theme picker and select **Comments only**.

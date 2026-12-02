@@ -1,9 +1,35 @@
 {
 	"name": "Comments only",
+	"semanticHighlighting": false,
 	"colors": {
 		"editor.background": "#f9fafa",
 		"editor.foreground": "#333333",
 		"editorCursor.foreground": "#5fb4b4",
+		"editor.lineHighlightBackground": "#e3e6e8",
+		"editor.selectionBackground": "#d5d9dd",
+		"editor.inactiveSelectionBackground": "#ebeeef",
+		"editor.findMatchBackground": "#fac761",
+		"editor.findMatchForeground": "#333333",
+		"editor.findMatchHighlightBackground": "#fac76166",
+		"editorIndentGuide.background1": "#dbdcdc",
+		"editorIndentGuide.activeBackground1": "#5fb4b4",
+		"editorBracketPairGuide.activeBackground1": "#5fb4b480",
+		"editorBracketPairGuide.activeBackground2": "#5fb4b480",
+		"editorBracketPairGuide.activeBackground3": "#5fb4b480",
+		"editorBracketPairGuide.activeBackground4": "#5fb4b480",
+		"editorBracketPairGuide.activeBackground5": "#5fb4b480",
+		"editorBracketPairGuide.activeBackground6": "#5fb4b480",
+		"editorBracketMatch.background": "#00000000",
+		"editorBracketMatch.border": "#f9ae58",
+		"editorBracketHighlight.foreground1": "#333333",
+		"editorBracketHighlight.foreground2": "#333333",
+		"editorBracketHighlight.foreground3": "#333333",
+		"editorBracketHighlight.foreground4": "#333333",
+		"editorBracketHighlight.foreground5": "#333333",
+		"editorBracketHighlight.foreground6": "#333333",
+		"editorBracketHighlight.unexpectedBracket.foreground": "#ec5f66",
+		"editorError.foreground": "#ec5f66",
+		"editor.linkedEditingBackground": "#c695c64d",
 		"activityBar.background": "#0000001a",
 		"activityBar.foreground": "#00000066",
 		"statusBar.background": "#00000055",
@@ -14,18 +40,21 @@
 			"name": "Comments",
 			"scope": [
 				"comment",
-				"punctuation.definition.comment"
+				"punctuation.definition.comment",
+				"source.python string.quoted.docstring"
 			],
 			"settings": {
-				"fontStyle": "italic",
 				"foreground": "#2f8529"
 			}
 		},
 		{
-			"name": "Invalid - Illegal",
-			"scope": "invalid.illegal",
+			"name": "Errors",
+			"scope": [
+				"invalid.illegal",
+				"message.error"
+			],
 			"settings": {
-				"foreground": "#50c072"
+				"foreground": "#ec5f66"
 			}
 		}
 	]
