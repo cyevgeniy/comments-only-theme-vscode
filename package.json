@@ -4,6 +4,7 @@
   "description": "A light theme with green comments and monochrome code",
   "version": "0.0.1",
   "license": "MIT",
+  "icon": "images/icon.png",
   "repository": {
     "type": "git",
     "url": "https://github.com/cyevgeniy/comments-only-theme-vscode.git"

@@ -1,6 +1,6 @@
 # Comments only
 
-![Comments only logo](./logo.png)
+![Comments only logo](./images/icon.png)
 
 A light VS Code theme that highlights comments in green and gives ordinary code a single foreground color. It is based on the [Comments-only color scheme for Sublime Text](https://github.com/cyevgeniy/sublime-comments-only).
 
