@@ -4,6 +4,7 @@
   "description": "A light theme with green comments and monochrome code",
   "version": "0.0.1",
   "license": "MIT",
+  "publisher": "evg",
   "icon": "images/icon.png",
   "repository": {
     "type": "git",
