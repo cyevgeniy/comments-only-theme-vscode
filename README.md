@@ -2,7 +2,7 @@
 
 ![Comments only logo](./images/icon.png)
 
-A light VS Code theme that highlights comments in green and gives ordinary code a single foreground color. It is based on the [Comments-only color scheme for Sublime Text](https://github.com/cyevgeniy/sublime-comments-only).
+Light and dark VS Code themes that highlight comments in green and give ordinary code a single foreground color. They are based on the [Comments-only color scheme for Sublime Text](https://github.com/cyevgeniy/sublime-comments-only).
 
 ## Build the VSIX
 
@@ -17,7 +17,7 @@ The command creates `comments-only-<version>.vsix` in the repository root, using
 ## Install from a VSIX
 
 1. In VS Code, run **Extensions: Install from VSIX…** and select the package.
-2. Open the Color Theme picker and select **Comments only**.
+2. Open the Color Theme picker and select **Comments only** or **Comments only Dark**.
 
 ## Publish to the Visual Studio Marketplace
 
@@ -41,4 +41,4 @@ See the [VS Code publishing guide](https://code.visualstudio.com/api/working-wit
 ## Try it locally
 
 1. Open this repository in VS Code and press F5 to launch an Extension Development Host.
-2. In the new window, open the Color Theme picker and select **Comments only**.
+2. In the new window, open the Color Theme picker and select **Comments only** or **Comments only Dark**.

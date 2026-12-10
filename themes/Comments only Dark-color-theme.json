@@ -1,0 +1,57 @@
+{
+	"name": "Comments only Dark",
+	"semanticHighlighting": false,
+	"colors": {
+		"editor.background": "#1E1F22",
+		"editor.foreground": "#D4D4D4",
+		"editorCursor.foreground": "#75BDBB",
+		"editor.lineHighlightBackground": "#27292D",
+		"editor.selectionBackground": "#394C60",
+		"editor.inactiveSelectionBackground": "#323A46",
+		"editor.findMatchBackground": "#FAC761",
+		"editor.findMatchForeground": "#1E1F22",
+		"editor.findMatchHighlightBackground": "#FAC76133",
+		"editorIndentGuide.background1": "#373A40",
+		"editorIndentGuide.activeBackground1": "#75BDBB",
+		"editorBracketPairGuide.activeBackground1": "#75BDBB80",
+		"editorBracketPairGuide.activeBackground2": "#75BDBB80",
+		"editorBracketPairGuide.activeBackground3": "#75BDBB80",
+		"editorBracketPairGuide.activeBackground4": "#75BDBB80",
+		"editorBracketPairGuide.activeBackground5": "#75BDBB80",
+		"editorBracketPairGuide.activeBackground6": "#75BDBB80",
+		"editorBracketMatch.background": "#00000000",
+		"editorBracketMatch.border": "#F9AE58",
+		"editorBracketHighlight.foreground1": "#D4D4D4",
+		"editorBracketHighlight.foreground2": "#D4D4D4",
+		"editorBracketHighlight.foreground3": "#D4D4D4",
+		"editorBracketHighlight.foreground4": "#D4D4D4",
+		"editorBracketHighlight.foreground5": "#D4D4D4",
+		"editorBracketHighlight.foreground6": "#D4D4D4",
+		"editorBracketHighlight.unexpectedBracket.foreground": "#F28B90",
+		"editorError.foreground": "#F28B90",
+		"editor.linkedEditingBackground": "#C695C64D"
+	},
+	"tokenColors": [
+		{
+			"name": "Comments",
+			"scope": [
+				"comment",
+				"punctuation.definition.comment",
+				"source.python string.quoted.docstring"
+			],
+			"settings": {
+				"foreground": "#86BE78"
+			}
+		},
+		{
+			"name": "Errors",
+			"scope": [
+				"invalid.illegal",
+				"message.error"
+			],
+			"settings": {
+				"foreground": "#F28B90"
+			}
+		}
+	]
+}

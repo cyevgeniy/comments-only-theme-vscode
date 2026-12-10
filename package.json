@@ -1,8 +1,8 @@
 {
   "name": "comments-only",
   "displayName": "Comments only",
-  "description": "A light theme with green comments and monochrome code",
-  "version": "0.0.1",
+  "description": "Light and dark themes with green comments and monochrome code",
+  "version": "0.1.0",
   "license": "MIT",
   "publisher": "evg",
   "icon": "images/icon.png",
@@ -22,6 +22,11 @@
         "label": "Comments only",
         "uiTheme": "vs",
         "path": "./themes/Comments only-color-theme.json"
+      },
+      {
+        "label": "Comments only Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Comments only Dark-color-theme.json"
       }
     ]
   }
